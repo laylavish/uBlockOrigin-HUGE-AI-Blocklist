@@ -2494,6 +2494,7 @@ google.com##a[href*="netwrck.com"]:upward(2):remove()
 google.com##a[href*="civitaiarchive.com"]:upward(li):remove()
 google.com##a[href*="deepwiki.com"]:upward(li):remove()
 google.com##a[href*="civarchive.com"]:upward(li):remove()
+google.com##a[href*="solutionfall.com"]:upward(li):remove()
 
 
 ! Sites that have .art domain extension
