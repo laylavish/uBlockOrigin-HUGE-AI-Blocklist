@@ -3633,6 +3633,8 @@ github.com##div.AppHeader-CopilotChat
 github.com##div.copilotPreview__container
 github.com##li > a[href$="/copilot"]:upward(li)
 
+! // Azure Copilot
+portal.azure.com##[aria-label="Chat suggestions from Copilot"]
 
 ! // Just in case exceptions
 mail.google.com#@#a[href*="/play.ht"]:upward(2):remove()
