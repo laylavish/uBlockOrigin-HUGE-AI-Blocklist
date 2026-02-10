@@ -357,6 +357,7 @@
 
 
 # [.com sites]
+0.0.0.0 deepwiki.com
 0.0.0.0 appypie.com
 0.0.0.0 aicreate.com
 0.0.0.0 toolbaz.com
@@ -811,6 +812,7 @@
 
 
 # [.pub, io, .app, etc sites]
+0.0.0.0 deepwiki.org
 0.0.0.0 getmerlin.in
 0.0.0.0 transpic.cn
 0.0.0.0 sticky.cool
@@ -2300,5 +2302,6 @@
 0.0.0.0 www.homediningkitchen.com
 0.0.0.0 www.psichologyanswers.com
 0.0.0.0 www.umatechnology.org
+
 
 
