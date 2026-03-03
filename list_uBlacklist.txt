@@ -1778,6 +1778,7 @@
 *://*.homediningkitchen.com/*
 *://*.psichologyanswers.com/*
 *://*.umatechnology.org/*
+*://*.myheartliveshere.com/*
 
 
 # // VoiceMod shit
