@@ -354,6 +354,7 @@
 0.0.0.0 sunoai.ai
 0.0.0.0 thetawise.ai
 0.0.0.0 imagineanything.ai
+0.0.0.0 iamleo.ai
 
 
 # [.com sites]
@@ -656,6 +657,8 @@
 0.0.0.0 songtell.com
 0.0.0.0 prompt-com.com
 0.0.0.0 duolingoguides.com
+0.0.0.0 gemini.google.com
+0.0.0.0 grok.com
 0.0.0.0 deepseek.com
 0.0.0.0 peopleai.com
 0.0.0.0 airportcalgary.com
@@ -666,6 +669,9 @@
 0.0.0.0 netwrck.com
 0.0.0.0 civitaiarchive.com
 0.0.0.0 civarchive.com
+0.0.0.0 api.individual.githubcopilot.com
+0.0.0.0 search.brave.com
+0.0.0.0 claude.com
 
 
 # [.art sites]
@@ -1491,6 +1497,7 @@
 0.0.0.0 www.gab.ai
 0.0.0.0 www.mascots.ai
 0.0.0.0 www.mistral.ai
+0.0.0.0 chat.mistral.ai
 0.0.0.0 www.loverse.ai
 0.0.0.0 www.typli.ai
 0.0.0.0 www.yeschat.ai
@@ -2300,5 +2307,8 @@
 0.0.0.0 www.homediningkitchen.com
 0.0.0.0 www.psichologyanswers.com
 0.0.0.0 www.umatechnology.org
+
+
+
 
 
