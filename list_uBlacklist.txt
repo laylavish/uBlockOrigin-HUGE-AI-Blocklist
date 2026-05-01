@@ -365,6 +365,7 @@
 *://*.appypie.com/*
 *://*.aicreate.com/*
 *://*.toolbaz.com/*
+*://*.linuxvox.com/*
 *://*.chatbot.com/*
 *://*.hayo.com/*
 *://*.yodayo.com/*
@@ -816,6 +817,7 @@
 *://*.stable-diffusion-online.net/*
 *://*.stable-diffusion.net/*
 *://*.csdn.net/*
+*://*.codestudy.net/*
 *://*.podcastrocket.net/*
 *://*.promptpal.net/*
 *://*.novelai.net/*
