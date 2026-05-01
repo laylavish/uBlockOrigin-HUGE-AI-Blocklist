@@ -489,6 +489,7 @@
 0.0.0.0 descript.com
 0.0.0.0 lilybankai.com
 0.0.0.0 lightricks.com
+0.0.0.0 linuxvox.com
 0.0.0.0 poised.com
 0.0.0.0 wizishop.com
 0.0.0.0 domyshoot.com
@@ -794,6 +795,7 @@
 0.0.0.0 nicepixels.net
 0.0.0.0 stable-diffusion-online.net
 0.0.0.0 stable-diffusion.net
+0.0.0.0 codestudy.net
 0.0.0.0 csdn.net
 0.0.0.0 podcastrocket.net
 0.0.0.0 promptpal.net
