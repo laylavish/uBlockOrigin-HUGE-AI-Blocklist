@@ -3609,7 +3609,7 @@ google.com##a[href*="redbubble.com/people/digitalemporio/shop"]:upward(2):remove
 google.com##.YzCcne:remove()
 
 ! // Youtube AI Overview
-youtube.com###expandable-metadata:remove()
+youtube.com###expandable-metadata > .ytd-video-renderer.style-scope:has-text(Summary)
 
 ! // GitHub Copilot
 github.com##div > button > span > span > svg.octicon-copilot:upward(div)
