@@ -666,6 +666,7 @@
 0.0.0.0 netwrck.com
 0.0.0.0 civitaiarchive.com
 0.0.0.0 civarchive.com
+0.0.0.0 know-the-ada.com
 
 
 # [.art sites]
@@ -1811,6 +1812,7 @@
 0.0.0.0 www.netwrck.com
 0.0.0.0 www.civitaiarchive.com
 0.0.0.0 www.civarchive.com
+0.0.0.0 www.know-the-ada.com
 
 
 # [.art sites]
