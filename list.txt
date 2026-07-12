@@ -3624,6 +3624,11 @@ google.com##a[href*="redbubble.com/people/digitalemporio/shop"]:upward(2):remove
 ! // Google AI Overview
 google.com##.YzCcne:remove()
 
+! // Google replaced all related questions with ai lol
+google.com##.related-question-pair
+google.com##.cUnQKe
+
+
 ! // Google AI Mode search tab
 google.com##div[role="navigation"] span:has-text(AI Mode):upward(5):remove()
 
