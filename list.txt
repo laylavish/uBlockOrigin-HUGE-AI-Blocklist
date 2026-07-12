@@ -3645,3 +3645,4 @@ mail.google.com,drive.google.com,docs.google.com##div[role="tooltip"]:has-text(T
 ! // YouTube "Ask YouTube button" and "Your custom feed"
 youtube.com##.ytSearchboxComponentInputBoxAlignFocused.ytSearchboxComponentInputBoxUnified.ytSearchboxComponentInputBox > div
 youtube.com##.ytChipShapeStartIconPadding.ytChipShapeInactive.ytChipShapeChip
+youtube.com##.ytSearchboxComponentInputBox > div:nth-child(2), .ytSearchboxComponentActions
