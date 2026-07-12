@@ -3643,5 +3643,5 @@ mail.google.com#@#a[href*=".play.ht"]:upward(2):remove()
 mail.google.com,drive.google.com,docs.google.com##div[role="tooltip"]:has-text(Try Gemini):upward(3):remove()
 
 ! // YouTube "Ask YouTube button" and "Your custom feed"
-youtube.com##.ytSearchboxComponentInputBoxAlignFocused.ytSearchboxComponentInputBoxUnified.ytSearchboxComponentInputBoxDark.ytSearchboxComponentInputBox > div
+youtube.com##.ytSearchboxComponentInputBoxAlignFocused.ytSearchboxComponentInputBoxUnified.ytSearchboxComponentInputBox > div
 youtube.com##.ytChipShapeStartIconPadding.ytChipShapeInactive.ytChipShapeChip
