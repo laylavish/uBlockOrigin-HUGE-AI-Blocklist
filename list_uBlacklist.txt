@@ -360,6 +360,7 @@
 
 
 # Sites that have .com domain extension
+*://*.myhealthopedia.com/*
 *://*.steelefortress.com/*
 *://*.cybersecguide.com/*
 *://*.appypie.com/*
