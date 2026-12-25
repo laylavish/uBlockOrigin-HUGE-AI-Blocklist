@@ -3644,6 +3644,7 @@ mail.google.com,drive.google.com,docs.google.com##div[role="tooltip"]:has-text(T
 
 ! // YouTube: Ask (Gemini) buttons and description section
 youtube.com##yt-button-view-model:has(> button-view-model > button:is([aria-label="Ask"],[aria-label="Preguntar"]))
-youtube.com##button-view-model:has(> button:is([aria-label="Ask"],[aria-label="Preguntar"]))
+youtube.com,~m.youtube.com##button-view-model:has(> button:is([aria-label="Ask"],[aria-label="Preguntar"]))
+m.youtube.com##button-view-model:has(> button:is([aria-label="Ask"],[aria-label="Preguntar"])):style(position: absolute !important; visibility: hidden !important;)
 youtube.com##yt-video-description-youchat-section-view-model
 youtube.com##yt-carousel-item-view-model:is([aria-label="Ask"],[aria-label="Preguntar"])
